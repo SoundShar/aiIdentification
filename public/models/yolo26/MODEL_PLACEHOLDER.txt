@@ -1,0 +1,2 @@
+Placeholder: copy of yolov8 for local dev. Replace with Ultralytics TF.js export:
+  yolo export model=yolo26n.pt format=tfjs imgsz=640
